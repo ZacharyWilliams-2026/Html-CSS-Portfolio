@@ -1,11 +1,12 @@
-const progress = document.getElementsByClassName("skill-item");
+const progress = document.getElementsByClassName("progress");
 
 const progressValue = document.getElementsByClassName("skill-value");
 
 function setProgres () {
-    for (let i = 0; 1 < progress.length; i++) {
+    for (let i = 0; i < progress.length; i++) {
         progress[i].style.width = progressValue[i].textContent;
         progress[i].style.backgroundColor = "black";
+        progress[i].style.height = '20px';
     }
 
 }

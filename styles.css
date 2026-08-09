@@ -20,21 +20,19 @@ body  {
 
 
 .nav {
-    background-color: black;
     position:fixed;
     display: flex;
     justify-content: space-evenly;
     align-items: center;
     gap: 40px;
-    border: 1px solid black;
     padding: 10px;
     width: 100%;
     z-index: 1000;
     height: 100px;
+    background-color: #15111c;
 }
 
 .nav-content ul{
-    border: 1px solid black;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -47,8 +45,23 @@ body  {
     color: white;
 }
 
-.nav-btn {
-    border: 1px solid black;
+.nav-content ul li{
+    transition: text-shadow 0.1s ease,  color 0.1s ease;
+}
+
+.nav-content ul li:hover {
+    text-decoration: none;
+    text-shadow: 0 30px 5px white;
+}
+
+.nav-btn button{
+    background: linear-gradient(135deg,
+        blueviolet,
+        #7022ca,
+        #52054e);
+     box-shadow: 
+        0 4px 15px rgba(100, 38, 136, 0.15),
+        inset 0 1px 2px rgba(138, 50, 209, 0.8);
 }
 
 .nav-btn button {
@@ -75,7 +88,7 @@ body  {
 .hero-description {
     display: flex;
     flex-direction: column;
-    justify-content: space-evenly;
+    justify-content: center;
     width: 50%;
     padding: 10px;
     margin: 10px;
@@ -86,21 +99,30 @@ body  {
     font-size: 4rem;
     margin: 0;
 }
+
+.hero-description p{
+    margin-left: 50px;
+    margin-right: 50px;
+}
 .first   {
     color: white;
+    text-shadow: 0 8px 10px rgb(254, 251, 255);
 }
 .second {
     color: blueviolet;
+    text-align: end;
+    text-shadow: 0 8px 10px rgba(255, 255, 255, 0.35);
 }
 .hero-image {
     display: flex;
     justify-content: center;
     align-items: center;
     padding: 10px;
+    width: 50%;
 }
 
 .hero-image img {
-    width: 95%;
+    width: 100%;
 }
 
 .hero-features {
@@ -133,14 +155,20 @@ body  {
 }
 
 .offering header{
-    background-color: blueviolet;
     display: flex;
     color: white;
     font-size: 2rem;
     justify-content: center;
     align-items: center;
     margin: 10px;
-    height: 80px;
+    height: 50px;
+    background: linear-gradient(135deg,
+        blueviolet,
+        #7022ca,
+        #52054e);
+     box-shadow: 
+        0 4px 15px rgba(100, 38, 136, 0.15),
+        inset 0 1px 2px rgba(138, 50, 209, 0.8);
 }
 
 .offering-card{
@@ -326,32 +354,45 @@ body  {
 }
 
 .my-projects header {
-    background-color: blueviolet;
     display: flex;
     color: white;
     font-size: 2rem;
-    height: 80px;
+    height: 50px;
     justify-content: center;
     align-items: center;
     margin-top: 10px;
     margin-bottom: 10px;
     margin: 10px;
+    background: linear-gradient(135deg,
+        blueviolet,
+        #7022ca,
+        #52054e);
+     box-shadow: 
+        0 4px 15px rgba(100, 38, 136, 0.15),
+        inset 0 1px 2px rgba(138, 50, 209, 0.8);
 }
 .my-work header {
-    background-color: blueviolet;
     display: flex;
     color: white;
     font-size: 2rem;
     justify-content: center;
     align-items: center;
-    height: 80px;
+    height: 50px;
     margin: 10px;
+    background: linear-gradient(135deg,
+        blueviolet,
+        #7022ca,
+        #52054e);
+     box-shadow: 
+        0 4px 15px rgba(100, 38, 136, 0.15),
+        inset 0 1px 2px rgba(138, 50, 209, 0.8);
 }
 .skill-item {
-    border: 1px solid black;
     border-radius: 20px;
     display: flex;
     justify-content: space-between;
+    align-items: center;
+    gap: 10px;
     padding: 5px;
 }
 
@@ -400,10 +441,15 @@ body  {
 .banner {
     border-radius: 5px;
     margin: 10px;
-    background-color: blueviolet;
     color: white;
     font-weight: bold;
-    
+    background: linear-gradient(135deg,
+        blueviolet,
+        #7022ca,
+        #52054e);
+     box-shadow: 
+        0 4px 15px rgba(100, 38, 136, 0.15),
+        inset 0 1px 2px rgba(138, 50, 209, 0.8);
 }
 
 .banner-container  {
@@ -430,8 +476,14 @@ body  {
     height: 40px;
     border-style: none;
     border-radius: 10px;
-    background-color:blueviolet;
     color: white;
+    background: linear-gradient(135deg,
+        blueviolet,
+        #7022ca,
+        #52054e);
+     box-shadow: 
+        0 4px 15px rgba(100, 38, 136, 0.15),
+        inset 0 1px 2px rgba(138, 50, 209, 0.8);
 }
 
 footer {
@@ -491,3 +543,10 @@ footer {
 .connect ul li {
     list-style: none;
 }  */
+
+
+/* Media Queries*/
+
+/* @media (max-width: 768px) {
+
+} */
