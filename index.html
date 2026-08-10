@@ -27,31 +27,31 @@
   </div>
 <main>
 <section class="hero">
-<div class="container">
+<div class="hero-container">
     <div class="hero-description">
     <h1 class="first">Websites that help</h1>
     <h1 class="second">startups stand out</h1>
     <p>I build modern, responsive websites for startups and small businesss ready to grow
         their online presence.
     </p>
-    <ul class="hero-features">
+    <div class="hero-features">
         <div class="feat">
             <img src="./images/moderndesign.png" alt="">
-            <li>Modern Design</li>
+            <p>Modern Design</p>
         </div>
         <div class="feat">
             <img src="./images/cleancode.png" alt="">
-            <li>Clean Code</li>
+            <p>Clean Code</p>
         </div>
         <div class="feat">
             <img src="./images/responsive.png" alt="">
-            <li>Responsive</li>
+            <p>Responsive</p>
         </div>
         <div class="feat">
             <img src="./images/builtgrowth.png" alt="">
-            <li>Built for Growth</li>
+            <p>Built for Growth</p>
         </div>   
-    </ul>
+    </div>
     <div class="buttons">
         <button>VIEW MY WORK</button>
         <button>START A PROJECT</button>
@@ -167,100 +167,18 @@
     </div>
 </div>
 </section>
-<section class="about-me">
-    <div class="aboutme-container">
 
-        <div class="me">
-            <header><h3>ABOUT ME</h3></header>
-            <div class="me-img"></div>
-            <div class="me-descrip">
-                <p>I'm zach, a web developer and designer passionate
-                    about helping startups and small businesses establish a strong online presence.<br>
-                    I combine design and development to build websites that are not only
-                    beautifull,but fast, responsive and built for growth.
-                </p>
-            </div>
-        </div>
-
-        <div class="skills">
-            <header><h3>MY SKILLS</h3></header>
-            <div class="skill-list">
-                <div class="skill-item">
-                    <p>HTML/CSS</p>
-                    <div class="progress"></div>
-                    <p class="skill-value">95%</p>
-                </div>
-                <div class="skill-item">
-                    <p>Javascript</p>
-                    <div class="progress"></div>
-                    <p class="skill-value">85%</p>
-                </div>
-                <div class="skill-item">
-                    <p>React</p>
-                    <div class="progress"></div>
-                    <p class="skill-value">80%</p>
-                </div>
-                <div class="skill-item">
-                    <p>Node.js</p>
-                    <div class="progress"></div>
-                    <p class="skill-value">75%</p>
-                </div>
-                <div class="skill-item">
-                    <p>SQL/Databases</p>
-                    <div class="progress"></div>
-                    <p class="skill-value">75%</p>
-                </div>
-                <div class="skill-item">
-                    <p>UI/UX Design</p>
-                    <div class="progress"></div>
-                    <p class="skill-value">75%</p>
-                </div>
-            </div>
-        </div>
-        <div class="techstack">
-            <header><h3>TECHSTACK</h3></header>
-            <div class="techlist">
-                <div class="tech-item"><img src="./images/html.png" alt=""></div>
-                <div class="tech-item"><img src="./images/css.png" alt=""></div>
-                <div class="tech-item"><img src="./images/javascript.png" alt=""></div>
-                <div class="tech-item"><img src="./images/react.png" alt=""></div>
-                <div class="tech-item"><img src="./images/nodejs.png" alt=""></div>
-                <div class="tech-item"><img src="./images/sqlserver.png" alt=""></div>
-                <div class="tech-item"><img src="./images/Git.png" alt=""></div>
-                <div class="tech-item"><img src="./images/github.png" alt=""></div>
-                <div class="tech-item"><img src="./images/vscode.png" alt=""></div>
-                <div class="tech-item"><img src="./images/figma.png" alt=""></div>
-            </div>
-        </div>
-    </div>
-</section>
 <section class="comments">
-    <div class="comments-container">
-        <div class="comment">
-            <p><img src="./images/rate.png" alt=""></p>
-            <p>"Zach built our website from the ground up and delivered more than we expected. Highly recommended!"</p>
-            <p>- Sarah M.</p>
-            <p>Founder, Bloom Beauty</p>
-        </div>
-        <div class="comment">
-           <p><img src="./images/rate.png" alt=""></p>
-            <p>"Professional, reliable and easty to work with. Our new site looks amazing and has already brought in new customers"</p>
-            <p>- James T.</p>
-            <p>CEO, Apex Auto</p>
-        </div>
-        <div class="comment">
-            <p><img src="./images/rate.png" alt=""></p>
-            <p>"Great communication and attention to detail. I'll definetly work with Zach again on future projects"</p>
-            <p>- Liam R.</p>
-            <p>Owner, Grind House</p>
-        </div>
+    <button id="prevBtn">Previous</button>
+    <div id="comments-container">
     </div>
+    <button id="nextBtn">Next</button>
+    <p id="counter"></p>
 </section>
 
 <div class="banner">
     <div class="banner-container">
         <div class="banner-icon">
-            <!-- Add Icon-->
         </div>
         <div class="banner-text">
             <h3>Have a project in mind?</h3>
@@ -278,7 +196,7 @@
             <img src="./images/logo-white.png" alt="Zachary williams logo">
         </div>
         <div class="navigation">
-            <header><h6>NAVIGATION</h6></header>
+            <h6>NAVIGATION</h6>
             <ul>
                 <li><a href="#">Home</a></li>
                 <li><a href="#">Work</a></li>
@@ -288,7 +206,7 @@
             </ul>
         </div>
         <div class="service">
-            <header><h6>SERVICES</h6></header>
+            <h6>SERVICES</h6>
             <ul>
                 <li><a href="#">Business Website</a></li>
                 <li><a href="#">Landing Pages</a></li>
@@ -298,7 +216,7 @@
             </ul>
         </div>
         <div class="connect">
-            <header><h6>LET'S CONNECT</h6></header>
+            <h6>LET'S CONNECT</h6>
             <div class="socials"></div>
             <div class="rightsreserved"><p>2026 Zachary Williams.<br>
             All rights reserved.</p></div>
